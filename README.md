@@ -34,7 +34,7 @@ This repository bridges **computational social science** with critical sociologi
 To run the automated sociological evaluation pipeline on the RLHF benchmark dataset (`rlhf-dataset-sample.json`):
 
 ```bash
-python3 evaluate_alignment.py
+python3 evaluate_alignment.py ```
 
 ## Application to Generative AI & Alignment
 By comprehensively mapping the political economy of digital platforms, this framework is utilized to:

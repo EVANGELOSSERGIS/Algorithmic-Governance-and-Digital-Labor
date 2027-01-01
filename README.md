@@ -1,43 +1,54 @@
-# Algorithmic Governance & Platform Dynamics Framework
+# Algorithmic Governance and Digital Labor
 
-## Overview
-This repository outlines a theoretical and applied framework for understanding how artificial intelligence, algorithms, and digital platforms shape socio-cultural production. Based on my ongoing advanced sociological research, it bridges critical social theory with practical AI alignment, focusing on data ethics, algorithmic bias, and digital labor.
+A research-prototype repository by **Evangelos Sergis (Ευάγγελος Σέργης)**, PhD Candidate in Sociology at the Department of Sociology, University of the Aegean, and Associate Researcher at PHEPOC, National and Kapodistrian University of Athens (NKUA), in the “Science, Technology, Society” (STS) project.
 
-## Core Research Pillars
+The repository connects cultural and digital criminology and critical sociology with a strong STS approach. It asks how platforms regulate what is displayed and what remains hidden, and how that regulation reorganizes cultural production, authenticity, transgression, visibility labour, and artist–audience relations. It is not a software-engineering project and it contains no doctoral fieldwork or interview material.
 
-### 1. Algorithmic Bias & The Attention Economy
-* **Echo Chambers & Filter Bubbles:** Analyzing how recommendation algorithms prioritize engagement metrics, inadvertently reinforcing ideological segregation and algorithmic biases.
-* **Algorithmic Curation:** Evaluating how platform algorithms dictate cultural trends, moving away from organic socialization to automated, metric-driven visibility.
+Doctoral thesis: «Από το Αστικό Πεδίο στην Ψηφιακή Επιτέλεση: Μία Κριτική Προσέγγιση της Ραπ Κουλτούρας στην Εποχή των Πλατφόρμων» (*From the Urban Field to Digital Performance: A Critical Approach to Rap Culture in the Age of Platforms*).
 
-### 2. Digital Labor & The "Prosumer"
-* **Data Extraction & Surplus Value:** Examining the digital factory model where users and creators function as prosumers (producers-consumers), providing free digital labor and behavioral metadata.
-* **Algorithmic Self-Discipline:** Understanding how creative output is structurally modified to meet algorithmic demands, forcing users into a state of internalized algorithmic surveillance.
+## Research focus
 
-### 3. Socio-Technical Networks & Human-AI Interaction
-* **Algorithms as Non-Human Actants:** Utilizing Actor-Network Theory to treat algorithms not merely as tools, but as active mediators that translate and alter human agency.
-* **The Cyborg Identity:** Exploring the bio-technological merger where digital personas and algorithmic metrics become an inseparable part of human identity.
+### Algorithmic curation and visibility
+Recommendation and moderation systems do not simply distribute finished cultural work. They shape which performances become visible, which metrics count as value, and which forms of expression creators learn to repeat. This repository examines that process through Bourdieu’s cultural field, capital, and algorithmic habitus, together with work on visibility labour and aspirational labour by Abidin and Duffy.
 
-### 4. Big Tech Monopolies & Digital Governance
-* **Chokepoint Capitalism:** Investigating the monopolistic control of data and digital infrastructure by tech giants, leading to platform illiberalism and digital authoritarianism.
-* **The Vectoralist Class:** Analyzing how modern power structures rely on the ownership of digital vectors and data pipelines, fundamentally changing the political economy of the internet.
-  
-* ## Theoretical & Methodological Integration (STS & Cultural Criminology)
+### Digital labour and prosumers
+Artists, producers, and audiences co-produce visibility, engagement, and value while platforms control distribution and monetization chokepoints. The relevant frame includes specified Marxian accounts of real subsumption and digital rent, Srnicek on lean platforms, and Giblin and Doctorow on chokepoint control.
 
-This repository bridges **computational social science** with critical sociological and criminological theory to audit how algorithmic architectures and neoliberal platform economies structure cultural production and digital deviance:
+### Technical code and algorithmic control
+Following Winner, Feenberg, Tympas (Τύμπας), and Gillespie, platform rules and ranking systems are treated as technical and institutional choices rather than neutral infrastructure. Foucault’s account of governmentality, Deleuze’s societies of control, and a critical use of Brusseau’s algorithmic positivism help distinguish moderation, prediction, and commercially rewarded visibility.
 
-* **Algorithmic Rigidity & Digital Performativity (Bergson & Bourdieu):** Operationalizing Henri Bergson’s concept of *"le mécanique plaqué sur du vivant"* (*the mechanical encrusted upon the living*) alongside Pierre Bourdieu’s field theory to analyze how recommendation algorithms (TikTok, YouTube, Spotify) rigidify living subcultural expressions—such as contemporary rap, trap, and New York/comedian drill—into standardized, monetizable digital tropes and symbolic capital.
-* **Socio-Technical Networks & Cyborg Agency (Latour & Haraway):** Employing Actor-Network Theory (ANT) and feminist technoscience to evaluate recommendation systems and LLMs not as neutral intermediaries, but as non-human actants that co-produce digital personas, affective labor, and subcultural visibility.
-* **Algorithmic Positivism & Cultural Criminology (Foucault & Adorno):** Auditing generative AI and platform moderation pipelines against neo-Lombrosian deterministic biases, preventing the conflation of stylized subcultural/artistic performativity ("digital gangsterism") with actual criminality while critiquing culture-industry standardization.
+### Cultural criminology and performed transgression
+Ferrell and Ilan inform the distinction between lived street codes, theatrical transgression, and platform-rewarded self-presentation. **Digital Gangsterism** names the transfer of street credibility and territorial performance into digital settings. **Digital Gangsumerism** names its further commodification, in which danger, illegality, and marginality become marketable signs consumed by audiences-prosumers. Goffman is used only as an observational tool for front-stage and back-stage performance, not as a general theory of platforms.
 
-## Computational Pipeline (`evaluate_alignment.py`)
+## Contents
 
-To run the automated sociological evaluation pipeline on the RLHF benchmark dataset (`rlhf-dataset-sample.json`):
+| Path | Purpose |
+| :--- | :--- |
+| `AI-Bias-Evaluation-Checklist.md` | Sociological checklist for reviewing AI outputs on algorithmic bias, digital labour, and subcultural representation |
+| `rlhf-dataset-sample.json` | Three synthetic illustrative examples, manually scored for discussion; not a benchmark and not fieldwork data |
+| `evaluate_alignment.py` | Prototype scorer that summarizes the manual scores and keyword-based thematic flags in the illustrative JSON file |
+| `LICENSE` | MIT License |
+
+## Prototype scorer
+
+`evaluate_alignment.py` does not call a model, train a system, or automate alignment evaluation. It reads three synthetic, manually scored examples and reports their mean normalized score, factual-accuracy and ethical-alignment pass rates, and simple thematic keyword counts. Those outputs describe only the illustrative file; they are not model metrics and must not be generalized.
 
 ```bash
-python3 evaluate_alignment.py 
+python3 evaluate_alignment.py
+```
 
-## Application to Generative AI & Alignment
-By comprehensively mapping the political economy of digital platforms, this framework is utilized to:
-1. Identify and mitigate systemic biases in AI training datasets. 
-2. Ensure structural accuracy and ethical compliance in Generative AI models.
-3. Formulate robust policy guidelines that protect human agency in highly automated systems. ```
+## Data and confidentiality
+
+All examples are synthetic and illustrative. No interview material, field notes, participant information, private handles, client material, or NDA-covered QA content is included.
+
+## AI-assisted vibe coding disclosure
+
+AI-assisted vibe coding disclosure: The code in this repository was produced through AI-assisted vibe coding under my scientific direction. I am a sociologist and AI evaluation practitioner, not a professional software engineer. I designed the research questions, taxonomy, rubric, dataset logic and evaluation criteria, and I reviewed and tested the outputs. The implementation was generated with AI assistance and should be read as a research prototype, not production software.
+
+## Author
+
+**Evangelos Sergis (Ευάγγελος Σέργης)**  
+PhD Candidate in Sociology, University of the Aegean (officially accepted December 2025; doctoral work began January 2026; supervisor: Efstratios Georgoulas)  
+Associate Researcher, PHEPOC, NKUA  
+Subject Matter Expert (SME), Sociologist, AI Data Trainer, and IT/SaaS Ops Generalist  
+Athens, Greece · Greek (native) · English (C2)

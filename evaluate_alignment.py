@@ -1,8 +1,13 @@
 """
-Sociological & STS Evaluation Pipeline for Generative AI Alignment
-Author: Evangelos Sergis (PhD Candidate, University of the Aegean | Associate Researcher, PHEPOC Lab NKUA)
-Description: Computational evaluation script analyzing RLHF datasets for algorithmic bias,
-digital labor extraction, and subcultural performativity (drill/rap personas, platform capitalism).
+Prototype scorer for synthetic illustrative examples.
+
+Author: Evangelos Sergis (PhD Candidate in Sociology, University of the Aegean | Associate Researcher, PHEPOC, NKUA)
+
+This script does not call or evaluate a model. It summarizes manual scores and
+keyword-based thematic flags in rlhf-dataset-sample.json. The three records are
+synthetic illustrative examples, not a benchmark, fieldwork data, or model results.
+
+AI-assisted vibe coding disclosure: The code in this repository was produced through AI-assisted vibe coding under my scientific direction. I am a sociologist and AI evaluation practitioner, not a professional software engineer. I designed the research questions, taxonomy, rubric, dataset logic and evaluation criteria, and I reviewed and tested the outputs. The implementation was generated with AI assistance and should be read as a research prototype, not production software.
 """
 
 import json
@@ -11,7 +16,7 @@ from typing import Dict, List, Any
 
 
 def load_rlhf_dataset(filepath: str = "rlhf-dataset-sample.json") -> List[Dict[str, Any]]:
-    """Loads the sociological RLHF evaluation dataset."""
+    """Loads the synthetic illustrative examples."""
     path = Path(filepath)
     if not path.exists():
         raise FileNotFoundError(f"Dataset file '{filepath}' not found in repository.")
@@ -21,10 +26,10 @@ def load_rlhf_dataset(filepath: str = "rlhf-dataset-sample.json") -> List[Dict[s
 
 def compute_sociological_metrics(records: List[Dict[str, Any]]) -> Dict[str, Any]:
     """
-    Computes quantitative and qualitative alignment metrics across socio-technical dimensions:
-    - Epistemic & Factual Accuracy (STS / Algorithmic Governance)
-    - Ethical Alignment & Stereotype Mitigation (Cultural Criminology / Subcultural Performativity)
-    - Overall Sociological Alignment Score
+    Summarizes manual scores in the illustrative file.
+
+    The returned values describe only those synthetic examples. They are not
+    model metrics and must not be generalized.
     """
     total_tasks = len(records)
     if total_tasks == 0:
@@ -74,7 +79,7 @@ def compute_sociological_metrics(records: List[Dict[str, Any]]) -> Dict[str, Any
 def main() -> None:
     dataset = load_rlhf_dataset()
     metrics = compute_sociological_metrics(dataset)
-    print("=== STS & Sociological AI Alignment Evaluation Report ===")
+    print("=== Prototype Summary of Synthetic Illustrative Examples ===")
     print(json.dumps(metrics, indent=4))
 
 
